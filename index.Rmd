@@ -1,0 +1,33 @@
+---
+title: "Summary of Chambers et al. (2020)"
+author: "Bethlehem"
+date: "2025-11-08"
+output: html_document
+---
+
+GitHub Username: Bethlehem
+ GitHub Repository:https://github.com/Behlehem/assignment6_reproducibility.git
+ # Introduction
+ 
+Chambers-et-al-2020-studied how lifelong aerobic exercise affect muscle health as people age.they want to find out wheather decades of regular training can protect muscle size and reduce fat inside muscles.
+ 
+ # Method 
+ 
+The researcher compared three groups: Young exercisers; older lifelong exercisers; and older non-exercisers.Using MRI, they measured leg musle size and IMAT and tested leg strength and power.
+
+#Results ans Conclusion
+Compared to non-exercisers, those who trained their entire lives retained significantly greater muscle and strength.The amount of thigh fat in both sexes is roughly half.All things considered, lifelong exercisers assist maintain muscle quality as they age
+
+#Figure 
+Below is figures 2  from the orginal paper by Chambers et al. (2020).showing the percentage of IMAT in the thigh for women (A) and men (B) across three groups: Young exerciserS(YE); lifelong exercisers(LLE) and Older healthy  non-exercisers(OH) 
+
+[Figure 2. from Chambers et al. (2020)](Picture1.jpg
+Figure 2. Whole-thigh IMAT (%) for Women (A) and (B).Adapted from Chambers et al. (2020).
+
+
+
+
+
+
+ 
+ 
